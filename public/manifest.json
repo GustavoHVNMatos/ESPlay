@@ -1,0 +1,19 @@
+{
+  "name": "ESPlay — Console maker educacional",
+  "short_name": "ESPlay",
+  "description": "Console portátil educacional com ESP32 e tela colorida ST7735S: jogos autorais, criador de quizzes, modo menu opcional e painel do professor via USB.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1F5EFF",
+  "background_color": "#EDF1F4",
+  "icons": [
+    {
+      "src": "img/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

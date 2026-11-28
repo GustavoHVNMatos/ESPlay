@@ -1,9 +1,12 @@
-const CACHE = 'esplay-v2';
+const CACHE = 'esplay-v3';
 const ASSETS = [
   './',
   './index.html',
+  './manifest.json',
   './styles.css',
+  './img/icon.svg',
   './img/case-esplay.png',
+  './img/console-montado.png',
   './img/esquema-ligacoes.svg',
   './downloads/CaseESPboyV5.stl',
   './games/games.json',

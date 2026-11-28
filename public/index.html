@@ -12,6 +12,7 @@
 <meta property="og:description" content="5 jogos educativos prontos, criador de quizzes personalizado, modo menu opcional e painel do professor via USB.">
 <meta property="og:image" content="img/case-esplay.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F5EFF'/%3E%3Crect x='5' y='6' width='22' height='12' rx='2' fill='%2305070B'/%3E%3Crect x='7' y='21' width='7' height='3' fill='%23fff'/%3E%3Crect x='9' y='19' width='3' height='7' fill='%23fff'/%3E%3Ccircle cx='23' cy='23' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -68,6 +69,8 @@
         <p>Cada jogo guarda na memória flash do ESP32 o melhor placar, o número de partidas e os acertos e erros por assunto. Ao ligar o console no computador, o painel mostra o nível da turma e onde ela mais erra.</p>
         <h3>Unitário ou com Menu</h3>
         <p>Por padrão, o professor grava um jogo por vez para manter a turma focada na atividade avaliada. Se preferir, também é possível gerar um sketch opcional com menu para reunir vários jogos autorais no mesmo console.</p>
+        <h3>Equipe e código aberto</h3>
+        <p>Desenvolvido por <b>Everton Anunciação, Gustavo Henrique, Gustavo Mendes e Thiago Sampaio</b> sob licença aberta <b>MIT</b>, permitindo livre uso, estudo e adaptação em escolas.</p>
       </div>
       <ol class="flow">
         <li><div><b>Baixar os arquivos</b><span>STL oficial da carcaça, pinagem validada e sketch de teste dos botões.</span></div></li>
@@ -157,13 +160,20 @@
     </div>
 
     <div class="panel case-card" id="construa-arquivos">
-      <figure class="case-fig">
-        <img src="img/case-esplay.png" alt="Render 3D da carcaça oficial do ESPlay em duas partes: tampa com recorte da tela e furos dos 5 botões, e base interna para a placa." loading="lazy">
-        <figcaption class="caption">Case oficial em duas partes (<span class="mono">190 × 135 × 28 mm</span>).</figcaption>
-      </figure>
+      <div class="case-media">
+        <figure class="case-fig">
+          <img src="img/case-esplay.png" alt="Render 3D da carcaça oficial do ESPlay em duas partes: tampa com recorte da tela e furos dos 5 botões, e base interna para a placa." loading="lazy">
+          <figcaption class="caption">Case oficial em duas partes (<span class="mono">190 × 135 × 28 mm</span>).</figcaption>
+        </figure>
+        <figure class="case-fig">
+          <img src="img/console-montado.png" alt="Foto do console ESPlay montado exibindo a tela inicial com display colorido ST7735S e cinco botões táteis." loading="lazy">
+          <figcaption class="caption">Foto do console montado (as cores dos botões podem variar conforme disponibilidade de peças).</figcaption>
+        </figure>
+      </div>
       <div class="case-info">
         <h3>Arquivos oficiais para imprimir e testar</h3>
         <p class="muted">Os sketches dos jogos já vêm completos e autônomos usando apenas as bibliotecas da Adafruit: não precisa instalar nenhum arquivo <span class="mono">.zip</span> de plataforma extra.</p>
+        <p class="muted small"><b>Impressão 3D sugerida (PLA):</b> altura de camada <span class="mono">0,2 mm</span>, preenchimento <span class="mono">15–20%</span> e conferir no fatiador a orientação das duas peças e eventuais suportes nos recortes da tampa.</p>
         <div class="downloads">
           <a class="btn primary" href="downloads/CaseESPboyV5.stl" download="CaseESPboyV5.stl">Baixar carcaça oficial (.stl)</a>
           <a class="btn" href="games/testebotoes.ino" download="TesteBotoes.ino">Baixar Teste de Botões (.ino)</a>
@@ -616,8 +626,8 @@
       <h2>Próximos passos do projeto</h2>
     </div>
     <div class="road">
-      <div class="panel"><span class="tag soon">Teste em campo</span><h3>Validação dos 5 jogos e USB na escola</h3><p class="muted">Testar todos os sketches autônomos, o modo menu opcional e a leitura/gravação de ID via Web Serial com a turma.</p></div>
-      <div class="panel"><span class="tag soon">Publicação</span><h3>Colocar o site no ar em HTTPS</h3><p class="muted">Publicar a pasta <span class="mono">public/</span> gratuitamente no GitHub Pages, Cloudflare Pages ou Netlify para uso direto nos laboratórios.</p></div>
+      <div class="panel"><span class="tag ok">Concluído</span><h3>Bancada e site no ar</h3><p class="muted">Testes práticos no hardware ST7735S realizados e plataforma publicada gratuitamente no GitHub Pages em HTTPS.</p></div>
+      <div class="panel"><span class="tag soon">Em validação</span><h3>Painel USB no GitHub Pages</h3><p class="muted">Validar a leitura e gravação de <span class="mono">ID &lt;n&gt;</span> via Web Serial diretamente pelo link publicado no laboratório escolar.</p></div>
       <div class="panel"><span class="tag soon">Futuro</span><h3>Gravação direta pelo navegador</h3><p class="muted">Avaliar envio de binários compilados direto via Web Serial, sem abrir a Arduino IDE.</p></div>
       <div class="panel"><span class="tag soon">Futuro</span><h3>Biblioteca comunitária</h3><p class="muted">Espaço para receber e publicar quizzes criados por professores de outras escolas.</p></div>
     </div>
@@ -627,8 +637,8 @@
 
 <div class="wrap">
   <footer>
-    <span><b>ESPlay</b>, console maker educacional</span>
-    <span>Versão com hardware ST7735S 160×128 validado e STL oficial (<span class="mono">CaseESPboyV5.stl</span>). Dados marcados como exemplo no painel são fictícios.</span>
+    <span><b>ESPlay</b> · Licença aberta MIT · Equipe: Everton Anunciação, Gustavo Henrique, Gustavo Mendes e Thiago Sampaio</span>
+    <span>Hardware ST7735S 160×128 validado (<span class="mono">CaseESPboyV5.stl</span>). Dados marcados como exemplo no painel são fictícios.</span>
   </footer>
 </div>
 

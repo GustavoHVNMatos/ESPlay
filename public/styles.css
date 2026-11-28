@@ -321,12 +321,14 @@ table.grid .spark { width: 80px; }
 .stl-canvas:active { cursor: grabbing; }
 .stl-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; padding: 10px 12px; border-top: 2px solid var(--ink); }
 .stl-acts { display: flex; flex-wrap: wrap; gap: 6px; }
-.case-card { margin-top: 24px; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; align-items: center; }
+.case-card { margin-top: 24px; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 24px; align-items: center; }
+.case-media { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 14px; align-items: start; }
 .case-fig { margin: 0; display: grid; gap: 8px; }
 .case-fig img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); background: #000; }
 .case-info { display: grid; gap: 12px; }
 .case-info .downloads { margin-top: 4px; }
 @media (max-width: 900px) { .case-card { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .case-media { grid-template-columns: minmax(0, 1fr); } }
 
 /* ===== modo menu (multi-jogos) ===== */
 .viability-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
